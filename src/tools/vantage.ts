@@ -28,12 +28,12 @@ interface ProviderCfg {
 
 const PROVIDERS: Record<Provider, ProviderCfg> = {
   aws: { detailTool: 'get-ec2-instance', regionTool: 'get-ec2-region-pricing', defaultRegion: 'us-east-1', label: 'AWS EC2' },
-  azure: { detailTool: 'get-azure-instance', regionTool: 'get-azure-region-pricing', defaultRegion: 'eastus', label: 'Azure' },
+  azure: { detailTool: 'get-azure-instance', regionTool: 'get-azure-region-pricing', defaultRegion: 'us-east', label: 'Azure' },
   gcp: { detailTool: 'get-gcp-instance', regionTool: 'get-gcp-region-pricing', defaultRegion: 'us-central1', label: 'GCP' },
 };
 
 /** Call the Vantage MCP (JSON-RPC over streamable HTTP) and return the text payload. Cached. */
-async function callVantage(tool: string, args: Record<string, string>): Promise<string> {
+async function callVantage(tool: string, args: Record<string, string | string[]>): Promise<string> {
   const cacheKey = `vantage_${tool}_${Object.values(args).join('_')}`;
   const cached = pricingCache.get<string>(cacheKey);
   if (cached) return cached;
@@ -84,6 +84,19 @@ export interface CloudInstancePriceParams {
   service?: 'ec2' | 'rds'; // aws only; rds prices managed databases (db.* instance types)
 }
 
+// Vantage keys Azure by its own slugs (d2sv5, us-east), not ARM names (Standard_D2s_v5, eastus).
+// ponytail: common ARM regions only; unknown names pass through, extend when a region errors.
+const AZURE_REGIONS: Record<string, string> = {
+  eastus: 'us-east', eastus2: 'us-east-2', westus: 'us-west', westus2: 'us-west-2', westus3: 'us-west-3',
+  centralus: 'us-central', northcentralus: 'us-north-central', southcentralus: 'us-south-central',
+  westcentralus: 'us-west-central', westeurope: 'europe-west', northeurope: 'europe-north',
+  brazilsouth: 'brazil-south', brazilsoutheast: 'brazil-southeast', canadacentral: 'canada-central',
+  southeastasia: 'asia-pacific-southeast', eastasia: 'asia-pacific-east', japaneast: 'japan-east',
+  germanywestcentral: 'germany-west-central', francecentral: 'france-central', uksouth: 'united-kingdom-south',
+};
+export const azureVantageType = (t: string) => t.replace(/^standard_/i, '').replace(/_/g, '').toLowerCase();
+export const azureVantageRegion = (r: string) => AZURE_REGIONS[r.toLowerCase()] ?? r;
+
 /** Raw live price + specs for one cloud instance type (EC2/RDS/Azure/GCP). */
 export async function getCloudInstancePrice(params: CloudInstancePriceParams) {
   const cfg = PROVIDERS[params.provider];
@@ -91,12 +104,14 @@ export async function getCloudInstancePrice(params: CloudInstancePriceParams) {
   const rds = params.provider === 'aws' && params.service === 'rds';
   const detailTool = rds ? 'get-rds-instance' : cfg.detailTool;
   const regionTool = rds ? 'get-rds-region-pricing' : cfg.regionTool;
-  const region = params.region || cfg.defaultRegion;
+  const azure = params.provider === 'azure';
+  const region = azure ? azureVantageRegion(params.region || cfg.defaultRegion) : params.region || cfg.defaultRegion;
   const os = params.os || (rds ? 'PostgreSQL' : 'Linux'); // RDS "os" column = DB engine
+  const vType = azure ? azureVantageType(params.instanceType) : params.instanceType;
 
   const [detail, pricing] = await Promise.all([
-    callVantage(detailTool, { instanceType: params.instanceType }),
-    callVantage(regionTool, { instanceType: params.instanceType, region }),
+    callVantage(detailTool, { instanceTypes: [vType] }),
+    callVantage(regionTool, { instanceTypes: [vType], region }),
   ]);
 
   const vcpu = parseSpec(detail, /vCPUs:\s*([0-9.]+)/i);

@@ -9,6 +9,8 @@ RUN git clone --depth 1 https://github.com/klaoslacerdacs/oci-pricing-mcp-br.git
 # generate-data recusa sobrescrever com resposta vazia), e o container antigo
 # segue no ar porque `up -d --build` só troca se o build passar.
 RUN npm run generate-data && npm run build
+# AWS (Lambda/S3/EKS/...): best-effort; on failure the bundle from the repo stays.
+RUN (npx tsx scripts/fetch-cloud-prices.ts && npm run build) || echo "AWS refresh failed, keeping bundled service-pricing.json"
 RUN npm install -g supergateway
 EXPOSE 8080
 CMD supergateway --stdio "node dist/index.js" --outputTransport streamableHttp --port 8080 --streamableHttpPath /mcp --stateful --healthEndpoint /healthz

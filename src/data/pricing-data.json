@@ -3,10 +3,10 @@
     "source": "Oracle Cloud Infrastructure Pricing API",
     "sourceUrl": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/",
     "verifyUrl": "https://www.oracle.com/cloud/price-list/",
-    "apiLastUpdated": "2026-06-02T13:15:14.854Z",
-    "bundledDataGenerated": "2026-06-03T22:33:42.837Z",
-    "totalProducts": 643,
-    "totalCategories": 111,
+    "apiLastUpdated": "2026-12-10T17:15:23.037Z",
+    "bundledDataGenerated": "2026-12-18T09:51:38.781Z",
+    "totalProducts": 669,
+    "totalCategories": 110,
     "currency": "USD",
     "pricingModel": "PAY_AS_YOU_GO",
     "notes": "OCI pricing is consistent across all commercial regions. Prices shown are Pay-As-You-Go rates in USD."
@@ -175,7 +175,7 @@
       "minMemoryGB": 128,
       "maxMemoryGB": 512,
       "localStorageGB": 6400,
-      "notes": "3 SKUs: OCPU B93121 $0.025 + memory B93122 $0.0015 + local NVMe B93123 $0.0612/unit-hr (6.8 units at 8 OCPU, scales with shape) \u2014 NVMe billed on top, not included here. Minimum 8 OCPU / 128 GB."
+      "notes": "3 SKUs: OCPU B93121 $0.025 + memory B93122 $0.0015 + local NVMe B93123 $0.0612/unit-hr (6.8 units at 8 OCPU, scales with shape) — NVMe billed on top, not included here. Minimum 8 OCPU / 128 GB."
     },
     {
       "service": "compute",
@@ -505,7 +505,7 @@
       "type": "nosql-on-demand",
       "description": "NoSQL Database - On-demand capacity",
       "unit": "request",
-      "pricePerUnit": 1e-06,
+      "pricePerUnit": 0.000001,
       "currency": "USD",
       "licenseIncluded": true,
       "notes": "Pay per read/write unit. First 200M reads free, 50M writes free."
@@ -729,7 +729,7 @@
       "type": "functions-invocations",
       "description": "OCI Functions - Per invocation charge",
       "unit": "invocation",
-      "pricePerUnit": 2e-07,
+      "pricePerUnit": 2e-7,
       "currency": "USD",
       "freePerMonth": 2000000,
       "notes": "First 2 million invocations/month free. $0.20 per million after."
@@ -739,10 +739,10 @@
       "type": "functions-execution",
       "description": "OCI Functions - Execution time (GB-seconds)",
       "unit": "GB-second",
-      "pricePerUnit": 1.417e-05,
+      "pricePerUnit": 0.00001417,
       "currency": "USD",
       "freePerMonth": 400000,
-      "notes": "First 400K GB-seconds/month free. Memory \u00d7 execution time."
+      "notes": "First 400K GB-seconds/month free. Memory × execution time."
     },
     {
       "service": "serverless",
@@ -2337,14 +2337,14 @@
       "displayName": "Oracle Exadata Exascale VM Filesystem Storage",
       "metricName": "Gigabyte (GB) Storage Capacity Per Month",
       "serviceCategory": "Exadata Exascale Infrastructure",
-      "priceUSD": 0.0425
+      "priceUSD": 0.0999
     },
     {
       "partNumber": "B107952",
       "displayName": "Oracle Exadata Exascale Smart Database Storage",
       "metricName": "Gigabyte (GB) Storage Capacity Per Month",
       "serviceCategory": "Exadata Exascale Infrastructure",
-      "priceUSD": 0.1156
+      "priceUSD": 0.1953
     },
     {
       "partNumber": "B107975",
@@ -2596,7 +2596,7 @@
       "displayName": "Oracle Exadata Exascale RDMA Compute Infrastructure",
       "metricName": "ECPU Per Hour",
       "serviceCategory": "Exadata Exascale Infrastructure",
-      "priceUSD": 0.025
+      "priceUSD": 0.0375
     },
     {
       "partNumber": "B109356",
@@ -2617,7 +2617,7 @@
       "displayName": "Oracle Exadata Exascale Additional Flash Cache",
       "metricName": "Gigabytes Per Hour",
       "serviceCategory": "Exadata Exascale Infrastructure",
-      "priceUSD": 0.0005
+      "priceUSD": 0.0009
     },
     {
       "partNumber": "B109380",
@@ -2837,13 +2837,6 @@
       "priceUSD": 0
     },
     {
-      "partNumber": "B110475",
-      "displayName": "OCI Fleet Application Management Service",
-      "metricName": "1 Managed Resource Per Month",
-      "serviceCategory": "Fleet Application Management",
-      "priceUSD": 0
-    },
-    {
       "partNumber": "B110500",
       "displayName": "OCI Streaming With Apache Kafka",
       "metricName": "OCPU Per Hour",
@@ -2876,14 +2869,21 @@
       "displayName": "Exadata Cloud Infrastructure - Database Server - X11M",
       "metricName": "Hosted Environment Per Hour",
       "serviceCategory": "Exadata Cloud Infrastructure X11M",
-      "priceUSD": 2.9032
+      "priceUSD": 6.3014
     },
     {
       "partNumber": "B110629",
       "displayName": "Exadata Cloud Infrastructure - Storage Server - X11M",
       "metricName": "Hosted Environment Per Hour",
       "serviceCategory": "Exadata Cloud Infrastructure X11M",
-      "priceUSD": 2.9032
+      "priceUSD": 5.4795
+    },
+    {
+      "partNumber": "B110631",
+      "displayName": "Exadata Database ECPU - Dedicated Infrastructure",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Exadata Database Service ECPUs",
+      "priceUSD": 0.336
     },
     {
       "partNumber": "B110632",
@@ -3096,34 +3096,6 @@
       "priceUSD": 0.001
     },
     {
-      "partNumber": "B111438",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 or Grok 4 - Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 3
-    },
-    {
-      "partNumber": "B111439",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 or Grok 4 - Output Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 15
-    },
-    {
-      "partNumber": "B111440",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 Mini - Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.3
-    },
-    {
-      "partNumber": "B111441",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 Mini - Output Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.5
-    },
-    {
       "partNumber": "B111450",
       "displayName": "Oracle Compute Cloud@Customer - Compute - E6 - Resource Commit",
       "metricName": "OCPU Per Hour",
@@ -3271,34 +3243,6 @@
       "priceUSD": 0.15
     },
     {
-      "partNumber": "B111552",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 Fast - Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 5
-    },
-    {
-      "partNumber": "B111553",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 Fast - Output Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 25
-    },
-    {
-      "partNumber": "B111554",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 Mini Fast - Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.6
-    },
-    {
-      "partNumber": "B111555",
-      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 3 Mini Fast - Output Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 4
-    },
-    {
       "partNumber": "B111564",
       "displayName": "Oracle Exadata Database on Dedicated Infrastructure - ECPU - Developer",
       "metricName": "ECPU Per Hour",
@@ -3310,35 +3254,7 @@
       "displayName": "Oracle Base Database Service - Database Storage",
       "metricName": "Gigabyte (GB) Storage Capacity Per Month",
       "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.0595
-    },
-    {
-      "partNumber": "B111585",
-      "displayName": "Oracle Base Database Service - Standard - ECPU",
-      "metricName": "ECPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.0538
-    },
-    {
-      "partNumber": "B111586",
-      "displayName": "Oracle Base Database Service - Enterprise - ECPU",
-      "metricName": "ECPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.1075
-    },
-    {
-      "partNumber": "B111587",
-      "displayName": "Oracle Base Database Service - High Performance - ECPU",
-      "metricName": "ECPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.2218
-    },
-    {
-      "partNumber": "B111588",
-      "displayName": "Oracle Base Database Service - BYOL - ECPU",
-      "metricName": "ECPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.0484
+      "priceUSD": 0.12
     },
     {
       "partNumber": "B111758",
@@ -3346,55 +3262,6 @@
       "metricName": "GPU Per Hour",
       "serviceCategory": "Compute - GPU",
       "priceUSD": 8.6
-    },
-    {
-      "partNumber": "B111799",
-      "displayName": "OCI Generative AI - xAI - Grok 3 or Grok 4 - Cached Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.75
-    },
-    {
-      "partNumber": "B111800",
-      "displayName": "OCI Generative AI - xAI - Grok 3 Mini - Cached Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.075
-    },
-    {
-      "partNumber": "B111801",
-      "displayName": "OCI Generative AI - xAI - Grok 3 Fast - Cached Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 1.25
-    },
-    {
-      "partNumber": "B111802",
-      "displayName": "OCI Generative AI - xAI - Grok 3 Mini Fast - Cached Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.15
-    },
-    {
-      "partNumber": "B111803",
-      "displayName": "OCI Generative AI - xAI -Grok 4 Code -Grok-Code-Fast-1-Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.2
-    },
-    {
-      "partNumber": "B111804",
-      "displayName": "OCI Generative AI - xAI - Grok 4 Code Grok-Code-Fast-1- Cached Input Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.02
-    },
-    {
-      "partNumber": "B111805",
-      "displayName": "OCI Generative AI - xAI -Grok 4 Code - Grok-Code-Fast-1-Output Tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 1.5
     },
     {
       "partNumber": "B111824",
@@ -3523,44 +3390,9 @@
       "priceUSD": 0.4
     },
     {
-      "partNumber": "B111900",
-      "displayName": "OCI Generative AI - xAI - Grok 4 Fast - Input Tokens less than 128K tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.2
-    },
-    {
-      "partNumber": "B111901",
-      "displayName": "OCI Generative AI - xAI - Grok 4 Fast - Input Tokens greater than 128K tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.4
-    },
-    {
-      "partNumber": "B111902",
-      "displayName": "OCI Generative AI - xAI - Grok 4 Fast - Cached Input Tokens less than 128K tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.05
-    },
-    {
-      "partNumber": "B111903",
-      "displayName": "OCI Generative AI - xAI - Grok 4 Fast - Cached Input Tokens greater than 128K tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.05
-    },
-    {
-      "partNumber": "B111904",
-      "displayName": "OCI Generative AI - xAI - Grok 4 Fast - Output Tokens less than 128K tokens",
-      "metricName": "1,000,000 Tokens",
-      "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 0.5
-    },
-    {
-      "partNumber": "B111905",
-      "displayName": "OCI Generative AI - xAI - Grok 4 Fast - Output Tokens greater than 128K tokens",
-      "metricName": "1,000,000 Tokens",
+      "partNumber": "B111882",
+      "displayName": "OCI Generative AI - Meta - Dedicated",
+      "metricName": "AI Unit Per Hour",
       "serviceCategory": "OCI Generative AI - Models",
       "priceUSD": 1
     },
@@ -3642,6 +3474,41 @@
       "priceUSD": 1
     },
     {
+      "partNumber": "B112009",
+      "displayName": "Oracle Base Database Service Cloud@Customer - Standard Edition",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Base Database Cloud@Customer",
+      "priceUSD": 0.0538
+    },
+    {
+      "partNumber": "B112010",
+      "displayName": "Oracle Base Database Service Cloud@Customer - Enterprise Edition",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Base Database Cloud@Customer",
+      "priceUSD": 0.1075
+    },
+    {
+      "partNumber": "B112011",
+      "displayName": "Oracle Base Database Service Cloud@Customer - Enterprise Edition High Performance",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Base Database Cloud@Customer",
+      "priceUSD": 0.2218
+    },
+    {
+      "partNumber": "B112012",
+      "displayName": "Oracle Base Database Service Cloud@Customer - Enterprise Edition Extreme Performance",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Base Database Cloud@Customer",
+      "priceUSD": 0.336
+    },
+    {
+      "partNumber": "B112013",
+      "displayName": "Oracle Base Database Service Cloud@Customer - All Editions BYOL",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Base Database Cloud@Customer",
+      "priceUSD": 0.0484
+    },
+    {
       "partNumber": "B112076",
       "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.2 - Output Tokens less than 200K Tokens",
       "metricName": "1,000,000 Tokens",
@@ -3710,6 +3577,27 @@
       "metricName": "1,000,000 Tokens",
       "serviceCategory": "OCI Generative AI - Models",
       "priceUSD": 5
+    },
+    {
+      "partNumber": "B112086",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 - Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 2
+    },
+    {
+      "partNumber": "B112087",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 - Cached Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 0.5
+    },
+    {
+      "partNumber": "B112097",
+      "displayName": "Oracle Data Infrastructure Cloud@Customer - Application Compute",
+      "metricName": "OCPU Per Hour",
+      "serviceCategory": "Base Database Cloud@Customer",
+      "priceUSD": 0.05
     },
     {
       "partNumber": "B112107",
@@ -3848,112 +3736,112 @@
       "partNumber": "B112540",
       "displayName": "OCI - Cloudflare Business Services",
       "metricName": "Instance Per Month",
-      "serviceCategory": "Business Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 300
     },
     {
       "partNumber": "B112541",
       "displayName": "OCI - Cloudflare Enterprise Entry Services",
       "metricName": "Instance Per Month",
-      "serviceCategory": "Enterprise Entry Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 2675
     },
     {
       "partNumber": "B112542",
       "displayName": "OCI - Cloudflare Enterprise Essential Services",
       "metricName": "Instance Per Month",
-      "serviceCategory": "Enterprise Essential Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 8325
     },
     {
       "partNumber": "B112543",
       "displayName": "OCI - Cloudflare Enterprise Advanced Services",
       "metricName": "Instance Per Month",
-      "serviceCategory": "Enterprise Advanced Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 28000
     },
     {
       "partNumber": "B112544",
       "displayName": "OCI - Cloudflare Domain",
       "metricName": "Domain Per Month",
-      "serviceCategory": "OCI Cloudflare Bundle Usage Overage",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 300
     },
     {
       "partNumber": "B112545",
       "displayName": "OCI - Cloudflare Certificate",
       "metricName": "Certificate Per Month",
-      "serviceCategory": "OCI Cloudflare Bundle Usage Overage",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 10
     },
     {
       "partNumber": "B112546",
       "displayName": "OCI - Cloudflare Workers",
       "metricName": "1,000,000 Requests Per Month",
-      "serviceCategory": "OCI Cloudflare Bundle Usage Overage",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 0.32
     },
     {
       "partNumber": "B112547",
       "displayName": "OCI - Cloudflare Workers CPU Time",
       "metricName": "1,000,000 Milliseconds Per Month",
-      "serviceCategory": "OCI Cloudflare Bundle Usage Overage",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 0.0222
     },
     {
       "partNumber": "B112548",
       "displayName": "OCI - Cloudflare Business Services Traffic",
       "metricName": "Terabyte Per Month",
-      "serviceCategory": "Business Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 250
     },
     {
       "partNumber": "B112549",
       "displayName": "OCI - Cloudflare Business Services Request",
       "metricName": "1,000,000 Requests Per Month",
-      "serviceCategory": "Business Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 2
     },
     {
       "partNumber": "B112550",
       "displayName": "OCI - Cloudflare Enterprise Entry Services Traffic",
       "metricName": "Terabyte Per Month",
-      "serviceCategory": "Enterprise Entry Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 542
     },
     {
       "partNumber": "B112551",
       "displayName": "OCI - Cloudflare Enterprise Entry Services Request",
       "metricName": "1,000,000 Requests Per Month",
-      "serviceCategory": "Enterprise Entry Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 2.5
     },
     {
       "partNumber": "B112552",
       "displayName": "OCI - Cloudflare Enterprise Essentials Services Traffic",
       "metricName": "Terabyte Per Month",
-      "serviceCategory": "Enterprise Essential Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 1038
     },
     {
       "partNumber": "B112553",
       "displayName": "OCI - Cloudflare Enterprise Essentials Services Request",
       "metricName": "1,000,000 Requests Per Month",
-      "serviceCategory": "Enterprise Essential Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 11.37
     },
     {
       "partNumber": "B112554",
       "displayName": "OCI - Cloudflare Enterprise Advanced Services Traffic",
       "metricName": "Terabyte Per Month",
-      "serviceCategory": "Enterprise Advanced Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 1825
     },
     {
       "partNumber": "B112555",
       "displayName": "OCI - Cloudflare Enterprise Advanced Services Request",
       "metricName": "1,000,000 Requests Per Month",
-      "serviceCategory": "Enterprise Advanced Services",
+      "serviceCategory": "Cloudflare@OCI",
       "priceUSD": 18
     },
     {
@@ -4006,11 +3894,123 @@
       "priceUSD": 0.0042
     },
     {
+      "partNumber": "B112582",
+      "displayName": "OCI - Compute - Red Hat Enterprise Linux OS - Virtual Machine (1 - 4 OCPUs)",
+      "metricName": "OCPU Per Hour",
+      "serviceCategory": "Compute - OS Images",
+      "priceUSD": 0.0288
+    },
+    {
+      "partNumber": "B112583",
+      "displayName": "OCI - Compute - Red Hat Enterprise Linux OS - Virtual Machine (5 - 63 OCPUs)",
+      "metricName": "OCPU Per Hour",
+      "serviceCategory": "Compute - OS Images",
+      "priceUSD": 0.0216
+    },
+    {
+      "partNumber": "B112584",
+      "displayName": "OCI - Compute - Red Hat Enterprise Linux OS - Virtual Machine (Greater Than 63 OCPUs)",
+      "metricName": "OCPU Per Hour",
+      "serviceCategory": "Compute - OS Images",
+      "priceUSD": 0.0192
+    },
+    {
+      "partNumber": "B112589",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 - Output Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 6
+    },
+    {
+      "partNumber": "B112590",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 - Input Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 4
+    },
+    {
+      "partNumber": "B112591",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 - Cached Input Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 1
+    },
+    {
+      "partNumber": "B112592",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 - Output Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 12
+    },
+    {
+      "partNumber": "B112593",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 Priority - Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 4
+    },
+    {
+      "partNumber": "B112594",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 Priority - Cached Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 1
+    },
+    {
+      "partNumber": "B112595",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 Priority - Output Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 12
+    },
+    {
+      "partNumber": "B112596",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 Priority - Input Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 8
+    },
+    {
+      "partNumber": "B112597",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 Priority - Cached Input Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 2
+    },
+    {
+      "partNumber": "B112598",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.6 Priority - Output Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 24
+    },
+    {
+      "partNumber": "B112599",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.3 Priority - Input Tokens less than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 2.5
+    },
+    {
+      "partNumber": "B112600",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.3 Priority - Cached Input Tokens less than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 0.4
+    },
+    {
+      "partNumber": "B112601",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.3 Priority - Output Tokens less than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 5
+    },
+    {
       "partNumber": "B112608",
       "displayName": "OCI Generative AI - xAI - Grok Text to Speech",
       "metricName": "1,000,000 Characters",
       "serviceCategory": "OCI Generative AI - Models",
-      "priceUSD": 4.2
+      "priceUSD": 15
     },
     {
       "partNumber": "B112609",
@@ -4039,6 +4039,258 @@
       "metricName": "GPU Per Hour",
       "serviceCategory": "Compute - GPU",
       "priceUSD": 4.5
+    },
+    {
+      "partNumber": "B112666",
+      "displayName": "Exadata Cloud Infrastructure - Database Server - X11MV",
+      "metricName": "Hosted Environment Per Hour",
+      "serviceCategory": "Exadata Cloud Infrastructure X11MV",
+      "priceUSD": 6.3014
+    },
+    {
+      "partNumber": "B112667",
+      "displayName": "Exadata Cloud Infrastructure - Storage Server - X11MV",
+      "metricName": "Hosted Environment Per Hour",
+      "serviceCategory": "Exadata Cloud Infrastructure X11MV",
+      "priceUSD": 5.4795
+    },
+    {
+      "partNumber": "B112724",
+      "displayName": "Oracle Base Database Compute Infrastructure",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Database - Base Database Service - Virtual Machine",
+      "priceUSD": 0.0251
+    },
+    {
+      "partNumber": "B112725",
+      "displayName": "Oracle Base Database Service - Standard - x86 - ECPU",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Database - Base Database Service - Virtual Machine",
+      "priceUSD": 0.0538
+    },
+    {
+      "partNumber": "B112726",
+      "displayName": "Oracle Base Database Service - Enterprise - x86 - ECPU",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Database - Base Database Service - Virtual Machine",
+      "priceUSD": 0.1075
+    },
+    {
+      "partNumber": "B112727",
+      "displayName": "Oracle Base Database Service - High Performance - x86 - ECPU",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Database - Base Database Service - Virtual Machine",
+      "priceUSD": 0.2218
+    },
+    {
+      "partNumber": "B112728",
+      "displayName": "Oracle Base Database Service - BYOL- x86 - ECPU",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Database - Base Database Service - Virtual Machine",
+      "priceUSD": 0.0484
+    },
+    {
+      "partNumber": "B112739",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.3 Priority - Input Tokens greater than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 5
+    },
+    {
+      "partNumber": "B112740",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.3 Priority - Cached Input Tokens greater than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 0.8
+    },
+    {
+      "partNumber": "B112741",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.3 Priority - Output Tokens greater than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 10
+    },
+    {
+      "partNumber": "B112742",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.2 Priority - Input Tokens less than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 2.5
+    },
+    {
+      "partNumber": "B112743",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.2 Priority - Cached Input Tokens less than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 0.4
+    },
+    {
+      "partNumber": "B112952",
+      "displayName": "OCI Device Data FHIR Service - Base",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Integration - Device Data FHIR Service",
+      "priceUSD": 0.59
+    },
+    {
+      "partNumber": "B112953",
+      "displayName": "OCI Device Data FHIR Service - Additional Storage",
+      "metricName": "Gigabyte (GB) Storage Capacity Per Month",
+      "serviceCategory": "Integration - Device Data FHIR Service",
+      "priceUSD": 0.039
+    },
+    {
+      "partNumber": "B113049",
+      "displayName": "Oracle Autonomous AI Vector Database - ECPU",
+      "metricName": "ECPU Per Hour",
+      "serviceCategory": "Database - Autonomous AI Database",
+      "priceUSD": 0.0807
+    },
+    {
+      "partNumber": "B113064",
+      "displayName": "OCI Queue - FIFO Queue",
+      "metricName": "1,000,000 Requests",
+      "serviceCategory": "OCI Queue",
+      "priceUSD": 0.5
+    },
+    {
+      "partNumber": "B113284",
+      "displayName": "OCI - Generative AI - Dedicated Model Hosting Fee - Model Import",
+      "metricName": "AI Unit Per Hour",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 1
+    },
+    {
+      "partNumber": "B113285",
+      "displayName": "OCI - Generative AI - Dedicated Model Hosting Fee - Meta",
+      "metricName": "AI Unit Per Hour",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 1
+    },
+    {
+      "partNumber": "B113286",
+      "displayName": "OCI - Generative AI - Dedicated Model Hosting Fee - OpenAI Open-Source",
+      "metricName": "AI Unit Per Hour",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 1
+    },
+    {
+      "partNumber": "B113299",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.2 Priority - Output Tokens less than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 5
+    },
+    {
+      "partNumber": "B113300",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.2 Priority - Input Tokens greater than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 5
+    },
+    {
+      "partNumber": "B113301",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.2 Priority - Cached Input Tokens greater than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 0.8
+    },
+    {
+      "partNumber": "B113302",
+      "displayName": "OCI - Generative AI - xAI - Grok 4.2 Priority - Output Tokens greater than 200K Tokens",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 10
+    },
+    {
+      "partNumber": "B113303",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 - Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 2
+    },
+    {
+      "partNumber": "B113304",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 - Cached Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 0.5
+    },
+    {
+      "partNumber": "B113305",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 - Output Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 6
+    },
+    {
+      "partNumber": "B113306",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 - Input Tokens long context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 4
+    },
+    {
+      "partNumber": "B113307",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 - Cached Input Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 1
+    },
+    {
+      "partNumber": "B113308",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 - Output Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 12
+    },
+    {
+      "partNumber": "B113309",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 Priority - Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 4
+    },
+    {
+      "partNumber": "B113310",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 Priority - Cached Input Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 1
+    },
+    {
+      "partNumber": "B113311",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 Priority - Output Tokens Short Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 12
+    },
+    {
+      "partNumber": "B113312",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 Priority - Input Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 8
+    },
+    {
+      "partNumber": "B113313",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 Priority - Cached Input Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 2
+    },
+    {
+      "partNumber": "B113314",
+      "displayName": "Oracle Cloud Infrastructure Generative AI - xAI - Grok 4.7 Priority - Output Tokens Long Context",
+      "metricName": "1,000,000 Tokens",
+      "serviceCategory": "OCI Generative AI - Models",
+      "priceUSD": 24
+    },
+    {
+      "partNumber": "B113421",
+      "displayName": "Public Safety and Security - Oracle Radio",
+      "metricName": "User Per Month",
+      "serviceCategory": "Radio Service",
+      "priceUSD": 5
     },
     {
       "partNumber": "B88290",
@@ -4272,13 +4524,6 @@
       "priceUSD": 0.3226
     },
     {
-      "partNumber": "B89646",
-      "displayName": "Oracle Visual Builder",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Application Development - Developer Cloud Service",
-      "priceUSD": 1.2365
-    },
-    {
       "partNumber": "B89734",
       "displayName": "Compute - GPU Standard - V2",
       "metricName": "GPU Per Hour",
@@ -4440,41 +4685,6 @@
       "priceUSD": 0.004
     },
     {
-      "partNumber": "B90569",
-      "displayName": "Oracle Base Database Service - Standard",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.215
-    },
-    {
-      "partNumber": "B90570",
-      "displayName": "Oracle Base Database Service - Enterprise",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.4301
-    },
-    {
-      "partNumber": "B90571",
-      "displayName": "Oracle Base Database Service - High Performance",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.8871
-    },
-    {
-      "partNumber": "B90572",
-      "displayName": "Oracle Base Database Service - Extreme Performance",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 1.3441
-    },
-    {
-      "partNumber": "B90573",
-      "displayName": "Oracle Base Database Service - BYOL",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.1935
-    },
-    {
       "partNumber": "B90617",
       "displayName": "Oracle Functions - Execution Time",
       "metricName": "10,000 GB Memory-Seconds",
@@ -4493,7 +4703,7 @@
       "displayName": "Exadata Database Cloud Service - Base System",
       "metricName": "Hosted Environment Per Hour",
       "serviceCategory": "Exadata Cloud Infrastructure Base System",
-      "priceUSD": 10.7527
+      "priceUSD": 21.5122
     },
     {
       "partNumber": "B90925",
@@ -6222,7 +6432,7 @@
       "displayName": "Oracle Autonomous AI Database Storage for Transaction Processing",
       "metricName": "Gigabyte Storage Capacity Per Month",
       "serviceCategory": "Database - Autonomous AI Database",
-      "priceUSD": 0.1156
+      "priceUSD": 0.1953
     },
     {
       "partNumber": "B95708",
@@ -6285,7 +6495,7 @@
       "displayName": "Oracle Autonomous AI Database Storage",
       "metricName": "Gigabyte Storage Capacity Per Month",
       "serviceCategory": "Database - Autonomous AI Database",
-      "priceUSD": 0.0244
+      "priceUSD": 0.0299
     },
     {
       "partNumber": "B95907",
@@ -6650,34 +6860,6 @@
       "metricName": "1,000 Transactions",
       "serviceCategory": "OCI Document Understanding",
       "priceUSD": 0
-    },
-    {
-      "partNumber": "B97197",
-      "displayName": "Oracle Base Database Service on Arm - Enterprise",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.2151
-    },
-    {
-      "partNumber": "B97198",
-      "displayName": "Oracle Base Database Service on Arm - High Performance",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.4436
-    },
-    {
-      "partNumber": "B97199",
-      "displayName": "Oracle Base Database Service on Arm - Extreme Performance",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.6721
-    },
-    {
-      "partNumber": "B97200",
-      "displayName": "Oracle Base Database Service on Arm - BYOL",
-      "metricName": "OCPU Per Hour",
-      "serviceCategory": "Database - Base Database Service - Virtual Machine",
-      "priceUSD": 0.0968
     },
     {
       "partNumber": "B97384",
@@ -9711,7 +9893,7 @@
       "service": "additional",
       "type": "opensearch",
       "name": "OCI Search with OpenSearch HA",
-      "description": "High availability OpenSearch cluster. No standalone node: minimum deployment is a full cluster (leader + data + dashboard nodes on E4 compute B93113/B93114, HA node B93709 $0.25/node-hr, block volume) \u2014 practical floor ~$313/month (2+2+2 OCPU nodes, 200 GB storage).",
+      "description": "High availability OpenSearch cluster. No standalone node: minimum deployment is a full cluster (leader + data + dashboard nodes on E4 compute B93113/B93114, HA node B93709 $0.25/node-hr, block volume) — practical floor ~$313/month (2+2+2 OCPU nodes, 200 GB storage).",
       "unit": "Node Per Hour",
       "pricePerUnit": 0.25,
       "currency": "USD",

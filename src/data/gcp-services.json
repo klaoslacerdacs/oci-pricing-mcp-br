@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-14T19:21:50.805159Z",
+  "generatedAt": "2026-12-18T09:51:39.939Z",
   "services": [
     {
       "serviceId": "0017-8C5E-5B91",
@@ -119,7 +119,7 @@
     },
     {
       "serviceId": "03C0-8240-4A98",
-      "displayName": "Moodle: The Ultimate Learning Management System"
+      "displayName": "Moodle LMS on Windows Server 2025"
     },
     {
       "serviceId": "03ED-D15C-9804",
@@ -259,7 +259,7 @@
     },
     {
       "serviceId": "09EA-6B4A-550E",
-      "displayName": "PrestaShop on Windows 2012 R2"
+      "displayName": "PrestaShop 9 on Windows Server 2019"
     },
     {
       "serviceId": "0A07-96A6-8158",
@@ -391,7 +391,7 @@
     },
     {
       "serviceId": "0E58-DAEF-CFCC",
-      "displayName": "OrangeHRM on Windows 2012 R2"
+      "displayName": "OrangeHRM HR Management on Windows Server 2019"
     },
     {
       "serviceId": "0E68-026D-C6B6",
@@ -451,7 +451,7 @@
     },
     {
       "serviceId": "10C7-0687-DBD2",
-      "displayName": "SQL Server 2016 Standard on Windows Server 2012 R2"
+      "displayName": "SQL Server 2022 Standard on Windows Server 2019 - Secured"
     },
     {
       "serviceId": "10ED-E1FF-CC33",
@@ -463,7 +463,7 @@
     },
     {
       "serviceId": "1156-0F2E-624C",
-      "displayName": "Introduction to LAMP Stack"
+      "displayName": "LAMP Apache MariaDB PHP on Ubuntu 24.04 LTS - Production Ready"
     },
     {
       "serviceId": "116A-ED39-D1F0",
@@ -535,7 +535,7 @@
     },
     {
       "serviceId": "1429-16A3-08BC",
-      "displayName": "Apache Tomcat: The Ultimate Web Server for Centos 7 and GCP"
+      "displayName": "Apache Tomcat 9 on AlmaLinux 9 - Hardened"
     },
     {
       "serviceId": "144D-4907-2A21",
@@ -751,7 +751,7 @@
     },
     {
       "serviceId": "1B1B-541D-F4B5",
-      "displayName": "WordPress on Redhat linux 7 and GCP"
+      "displayName": "WordPress on Red Hat Enterprise Linux 9 - Hardened"
     },
     {
       "serviceId": "1B2D-0FE8-F57F",
@@ -791,7 +791,7 @@
     },
     {
       "serviceId": "1C46-E8A3-8CDF",
-      "displayName": "WordPress on Ubuntu 16.04 lts and GCP"
+      "displayName": "WordPress on Ubuntu 24.04 LTS - Production Ready"
     },
     {
       "serviceId": "1C58-CF90-9614",
@@ -999,7 +999,7 @@
     },
     {
       "serviceId": "21BE-4D27-C9C4",
-      "displayName": "Apache Tomcat-The Ultimate Web Server for Ubuntu 18.04 lts bion"
+      "displayName": "Apache Tomcat 9 on Ubuntu 24.04 LTS - Production Ready"
     },
     {
       "serviceId": "21DE-23B8-C28A",
@@ -1051,7 +1051,7 @@
     },
     {
       "serviceId": "2379-84F2-4450",
-      "displayName": "Sense Traffic Pulse\u2122 and Cloud AutoML"
+      "displayName": "Sense Traffic Pulse™ and Cloud AutoML"
     },
     {
       "serviceId": "238F-572F-F2D2",
@@ -1095,7 +1095,7 @@
     },
     {
       "serviceId": "2524-445E-1178",
-      "displayName": "MediaWiki on Windows 2012 R2"
+      "displayName": "MediaWiki on Windows Server 2019"
     },
     {
       "serviceId": "2539-BF8D-81F7",
@@ -1107,7 +1107,7 @@
     },
     {
       "serviceId": "2556-4396-15B9",
-      "displayName": "Teradata VantageCloud Enterprise on Google Cloud"
+      "displayName": "Teradata VantageCloud Enterprise on GCP"
     },
     {
       "serviceId": "256F-92D0-D27D",
@@ -1119,7 +1119,7 @@
     },
     {
       "serviceId": "25E7-0954-E177",
-      "displayName": "Abantecart on Ubuntu 16.04 LTS"
+      "displayName": "AbanteCart Store on Ubuntu 24.04 LTS - Hardened"
     },
     {
       "serviceId": "2633-D310-1DB7",
@@ -1263,7 +1263,7 @@
     },
     {
       "serviceId": "2A1A-142F-94CB",
-      "displayName": "Node.js on Red Hat Enterprise Linux 7"
+      "displayName": "Node.js 22 with npm on Ubuntu 24.04 LTS - Enterprise Ready"
     },
     {
       "serviceId": "2A27-8988-64B8",
@@ -1275,7 +1275,7 @@
     },
     {
       "serviceId": "2A64-92E4-6871",
-      "displayName": "Piwigo Gallery on Windows 2012 R2"
+      "displayName": "Piwigo Photo Gallery on Windows Server 2019"
     },
     {
       "serviceId": "2AF2-C71B-98BC",
@@ -1287,7 +1287,7 @@
     },
     {
       "serviceId": "2B4F-0A3F-37C9",
-      "displayName": "Joomla: The Ultimate CMS for Ubuntu 14.04 lts and GCP"
+      "displayName": "Joomla on Debian 12"
     },
     {
       "serviceId": "2B5C-ED7A-1A76",
@@ -1299,7 +1299,7 @@
     },
     {
       "serviceId": "2BAB-AA10-2D98",
-      "displayName": "phpBB on Windows 2012 R2"
+      "displayName": "phpBB 3.3.15 on Windows Server 2019"
     },
     {
       "serviceId": "2BCF-F8B8-7A17",
@@ -1367,7 +1367,7 @@
     },
     {
       "serviceId": "2ED5-DE13-2295",
-      "displayName": "Redis\u00ae Server on Ubuntu 22.04"
+      "displayName": "Redis® Server on Ubuntu 22.04"
     },
     {
       "serviceId": "2EE0-C60B-AC2D",
@@ -1396,6 +1396,10 @@
     {
       "serviceId": "2FEA-DF04-685C",
       "displayName": "Datashare"
+    },
+    {
+      "serviceId": "3010-8003-0E6D",
+      "displayName": "Agent Registry"
     },
     {
       "serviceId": "3026-2FCF-11A2",
@@ -1455,7 +1459,7 @@
     },
     {
       "serviceId": "3203-AAF8-7D6F",
-      "displayName": "Sense Traffic Pulse\u2122 On-Demand Intelligent Video Analytics"
+      "displayName": "Sense Traffic Pulse™ On-Demand Intelligent Video Analytics"
     },
     {
       "serviceId": "321A-6E94-D996",
@@ -1491,7 +1495,7 @@
     },
     {
       "serviceId": "3377-D1B3-F030",
-      "displayName": "HeidiSQL on Windows 2012 R2"
+      "displayName": "HeidiSQL with MariaDB on Windows Server 2019"
     },
     {
       "serviceId": "3382-87F8-BDD6",
@@ -1503,7 +1507,7 @@
     },
     {
       "serviceId": "33C3-2389-DD71",
-      "displayName": "Veritas NetBackup CloudPoint\u2122 9.1"
+      "displayName": "Veritas NetBackup CloudPoint™ 9.1"
     },
     {
       "serviceId": "3450-1C42-A427",
@@ -1531,7 +1535,7 @@
     },
     {
       "serviceId": "3574-1454-8AA8",
-      "displayName": "Omni Device Lab Device Streaming"
+      "displayName": "Developer Device Platform Device Streaming"
     },
     {
       "serviceId": "35A1-F5B2-64AC",
@@ -1548,6 +1552,10 @@
     {
       "serviceId": "35E5-EB7C-B747",
       "displayName": "AtomicWP Cloud Workload Security for Docker"
+    },
+    {
+      "serviceId": "3601-2CCD-BEEE",
+      "displayName": "Application Topology"
     },
     {
       "serviceId": "3613-F1BA-9762",
@@ -1663,7 +1671,7 @@
     },
     {
       "serviceId": "391E-94C0-AD8B",
-      "displayName": "Visual Studio Enterprise 2015 on Windows server 2012r2 and GCP"
+      "displayName": "VS 2022 Enterprise on Windows Server 2025"
     },
     {
       "serviceId": "397C-4EF0-B6D5",
@@ -1715,7 +1723,7 @@
     },
     {
       "serviceId": "3AFC-B84F-8D20",
-      "displayName": "Dace IT\u2120with Sense Traffic Pulse\u2122 and Vertex AI"
+      "displayName": "Dace IT℠with Sense Traffic Pulse™ and Vertex AI"
     },
     {
       "serviceId": "3B09-28C6-811B",
@@ -1819,7 +1827,7 @@
     },
     {
       "serviceId": "3DEE-5B87-9006",
-      "displayName": "Veritas NetBackup\u2122"
+      "displayName": "Veritas NetBackup™"
     },
     {
       "serviceId": "3DF4-C6C6-8693",
@@ -1835,7 +1843,7 @@
     },
     {
       "serviceId": "3E23-BCDA-E488",
-      "displayName": "Jenkins on Ubuntu 14.04 LTS"
+      "displayName": "Jenkins LTS on Ubuntu 24.04 LTS - Optimized"
     },
     {
       "serviceId": "3E65-A14D-E29F",
@@ -1859,7 +1867,7 @@
     },
     {
       "serviceId": "3F7D-6DF5-9FEA",
-      "displayName": " Secured Postgresql on Windows 2012 R2"
+      "displayName": "PostgreSQL Community Server on Windows Server 2019"
     },
     {
       "serviceId": "3F95-DF13-A2A5",
@@ -1939,11 +1947,11 @@
     },
     {
       "serviceId": "42EC-B246-4DFF",
-      "displayName": "Apache Web Server with Ubuntu 20.04 LTS"
+      "displayName": "Apache WebServer on Ubuntu 20.04 lts focal"
     },
     {
       "serviceId": "4314-52BD-45A2",
-      "displayName": "Bugzilla on Windows 2012 R2"
+      "displayName": "Bugzilla 5.2 Bug Tracker on Windows Server 2019"
     },
     {
       "serviceId": "4360-24FD-4AF5",
@@ -2011,7 +2019,7 @@
     },
     {
       "serviceId": "4639-9F57-5C3D",
-      "displayName": "Internet Information Server with Windows 2019"
+      "displayName": "IIS Web Server on Windows Server 2019"
     },
     {
       "serviceId": "4644-091A-AA6D",
@@ -2019,7 +2027,7 @@
     },
     {
       "serviceId": "4660-B24B-A53B",
-      "displayName": "Django on Red Hat Enterprise Linux 7"
+      "displayName": "Django 5.2 LTS on Ubuntu 24.04 LTS"
     },
     {
       "serviceId": "46AE-CC50-E00E",
@@ -2063,7 +2071,7 @@
     },
     {
       "serviceId": "47C2-D59C-2006",
-      "displayName": "Joomla on Windows 2012 R2"
+      "displayName": "Joomla on Windows Server 2019"
     },
     {
       "serviceId": "4801-2221-E5BF",
@@ -2111,7 +2119,7 @@
     },
     {
       "serviceId": "49BA-D8AD-D705",
-      "displayName": "CentOS 8.3"
+      "displayName": "Golden Hardened Image on Ubuntu 20.04 lts focal"
     },
     {
       "serviceId": "49CF-0570-7CED",
@@ -2155,7 +2163,7 @@
     },
     {
       "serviceId": "4B88-C7A7-2E7B",
-      "displayName": "Sql Server 2017 Web on Windows Server 2022 "
+      "displayName": "SQL Server 2017 Web on Windows Server 2022 - Secured"
     },
     {
       "serviceId": "4BA4-ECF6-EB88",
@@ -2271,7 +2279,7 @@
     },
     {
       "serviceId": "4F40-2655-BB88",
-      "displayName": "Introduction to LAMP Stack"
+      "displayName": "LAMP Apache MariaDB PHP on Ubuntu 24.04 LTS - Optimized"
     },
     {
       "serviceId": "4F7A-EEA4-2B71",
@@ -2303,7 +2311,7 @@
     },
     {
       "serviceId": "507C-5C96-3F57",
-      "displayName": "Apache Web Server with RedHat 8"
+      "displayName": "Apache WebServer on Ubuntu 20.04 lts focal"
     },
     {
       "serviceId": "50C8-D359-64EA",
@@ -2371,11 +2379,11 @@
     },
     {
       "serviceId": "528A-362D-35F5",
-      "displayName": "MVC Forum on Windows 2012 R2"
+      "displayName": "MVCForum Cloud Image on Windows Server 2019"
     },
     {
       "serviceId": "52D3-9E56-9EBC",
-      "displayName": "Apache Tomcat-The Ultimate Web Server for Ubuntu 20.04 lts foca"
+      "displayName": "Apache Tomcat 9 on Ubuntu 22.04 LTS"
     },
     {
       "serviceId": "52DC-972A-39B2",
@@ -2383,7 +2391,7 @@
     },
     {
       "serviceId": "5311-6757-51A2",
-      "displayName": "Visual Studio Enterprise 2019 on Windows Server 2016"
+      "displayName": "VS 2019 Enterprise on Windows Server 2019"
     },
     {
       "serviceId": "538A-6646-0AC7",
@@ -2499,11 +2507,11 @@
     },
     {
       "serviceId": "56AA-8AC4-A092",
-      "displayName": "Apache Tomcat: The Ultimate Web Server for Centos 8 and GCP"
+      "displayName": "Apache Tomcat 9 on AlmaLinux 9 - Secured"
     },
     {
       "serviceId": "56DB-DD4F-1E6B",
-      "displayName": "Nginx-High-Performance Web Server for Ubuntu 18.04 lts bionic o"
+      "displayName": "NGINX Web Server on Ubuntu 24.04 LTS - Production Ready"
     },
     {
       "serviceId": "577C-275E-3D79",
@@ -2515,7 +2523,7 @@
     },
     {
       "serviceId": "57B5-0800-926C",
-      "displayName": "SQL Server 2016 Web on Windows Server 2016"
+      "displayName": "SQL Server 2022 Web on Windows Server 2019 - Secured"
     },
     {
       "serviceId": "57B5-6587-446A",
@@ -2547,7 +2555,7 @@
     },
     {
       "serviceId": "592F-B1C5-D57F",
-      "displayName": "Mediawiki With Ubuntu Server 20.04 LTS"
+      "displayName": "MediaWiki on Ubuntu 24.04 LTS"
     },
     {
       "serviceId": "5957-0099-AD5C",
@@ -2587,7 +2595,7 @@
     },
     {
       "serviceId": "5A9E-E4CF-3989",
-      "displayName": "Secure Your Cloud with Golden Hardened Image"
+      "displayName": "Golden Hardened Image on Ubuntu 24.04 LTS - Optimized"
     },
     {
       "serviceId": "5ABA-FDAC-EFDA",
@@ -2603,7 +2611,7 @@
     },
     {
       "serviceId": "5B11-E751-094F",
-      "displayName": "CentOS 7 Hardened"
+      "displayName": "Golden Hardened Image on Ubuntu 24.04 LTS - Hardened"
     },
     {
       "serviceId": "5B47-A9FF-7CCE",
@@ -2615,7 +2623,7 @@
     },
     {
       "serviceId": "5B4B-FC5C-5A9D",
-      "displayName": "HYCU R-Cloud\u2122 Platform"
+      "displayName": "HYCU R-Cloud™ Platform"
     },
     {
       "serviceId": "5BA9-8DD4-D85C",
@@ -2691,7 +2699,7 @@
     },
     {
       "serviceId": "5E21-E625-9127",
-      "displayName": "Mantis on Windows 2012 R2"
+      "displayName": "MantisBT 2.28.1 on Windows Server 2019"
     },
     {
       "serviceId": "5E34-962A-8DCF",
@@ -2723,11 +2731,11 @@
     },
     {
       "serviceId": "5F85-3212-C887",
-      "displayName": "DevStreamShift by Striim\u2122"
+      "displayName": "DevStreamShift by Striim™"
     },
     {
       "serviceId": "5FB8-1C45-6E1E",
-      "displayName": "BugNet on Windows 2012 R2"
+      "displayName": "BugNET Server Cloud Image on Windows Server 2019"
     },
     {
       "serviceId": "5FF3-2FED-2805",
@@ -2771,11 +2779,11 @@
     },
     {
       "serviceId": "60F6-6211-5EDF",
-      "displayName": "Docker: The Ultimate Solution for Centos 7 and GCP"
+      "displayName": "Docker CE Engine and CLI on AlmaLinux 9 - Hardened"
     },
     {
       "serviceId": "60F9-C2E3-59FC",
-      "displayName": "SQL Server 2017 Express on Windows Server 2012 R2"
+      "displayName": "SQL Server 2017 Express on Windows Server 2019"
     },
     {
       "serviceId": "60FC-C056-2AD0",
@@ -2815,7 +2823,7 @@
     },
     {
       "serviceId": "61DF-80CC-AC56",
-      "displayName": "DNN Platform-The Ultimate Solution for Windows server 2012r2 an"
+      "displayName": "DNN Platform Cloud Image on Windows Server 2012 R2"
     },
     {
       "serviceId": "61EB-263A-3DDF",
@@ -2887,7 +2895,7 @@
     },
     {
       "serviceId": "6410-3B66-DC46",
-      "displayName": "Discourse\u00ae packaged by Bitnami"
+      "displayName": "Discourse® packaged by Bitnami"
     },
     {
       "serviceId": "6426-5E03-C224",
@@ -2895,11 +2903,11 @@
     },
     {
       "serviceId": "6460-6D7F-91FD",
-      "displayName": "CentOS 7.8"
+      "displayName": "Golden Hardened Image on Ubuntu 22.04 LTS"
     },
     {
       "serviceId": "646F-466D-4C79",
-      "displayName": "Acquia Drupal on Ubuntu 14.04 LTS"
+      "displayName": "Acquia Drupal Platform on Ubuntu 24.04 LTS"
     },
     {
       "serviceId": "6473-3163-21D4",
@@ -2976,6 +2984,10 @@
     {
       "serviceId": "6763-E14D-F791",
       "displayName": "DKube"
+    },
+    {
+      "serviceId": "67A2-D887-2C4E",
+      "displayName": "Infrastructure Manager"
     },
     {
       "serviceId": "6818-A20C-2592",
@@ -3059,7 +3071,7 @@
     },
     {
       "serviceId": "69F6-D067-EDB2",
-      "displayName": "F5 BIG-IP VE \u2013 LTM/DNS   (BYOL, 1 Boot Location)"
+      "displayName": "F5 BIG-IP VE – LTM/DNS   (BYOL, 1 Boot Location)"
     },
     {
       "serviceId": "6A09-34A5-47D2",
@@ -3067,11 +3079,11 @@
     },
     {
       "serviceId": "6A61-BEF8-949C",
-      "displayName": "Iron Mountain InSight\u00ae"
+      "displayName": "Iron Mountain InSight®"
     },
     {
       "serviceId": "6A73-1BB1-C8FA",
-      "displayName": "Apache Web Server with CentOS 8.3"
+      "displayName": "Apache WebServer on Ubuntu 20.04 lts focal"
     },
     {
       "serviceId": "6A8D-CDFC-FEBF",
@@ -3119,7 +3131,7 @@
     },
     {
       "serviceId": "6CB6-0088-D9BB",
-      "displayName": "Veritas NetBackup\u2122 9.1"
+      "displayName": "Veritas NetBackup™ 9.1"
     },
     {
       "serviceId": "6CD9-8229-22B6",
@@ -3139,7 +3151,7 @@
     },
     {
       "serviceId": "6D0D-1152-54D0",
-      "displayName": "Bitnami package for Redis\u00ae High Availability"
+      "displayName": "Bitnami package for Redis® High Availability"
     },
     {
       "serviceId": "6D1E-C0E7-C9FD",
@@ -3255,7 +3267,7 @@
     },
     {
       "serviceId": "726C-7091-AB38",
-      "displayName": "Apache Web Server with RedHat 7"
+      "displayName": "Apache Web Server on Ubuntu 24.04 LTS - Hardened"
     },
     {
       "serviceId": "7283-C3DA-65F5",
@@ -3279,11 +3291,11 @@
     },
     {
       "serviceId": "735D-9479-4CD3",
-      "displayName": "SQL Server 2017 Standard on Windows Server 2019"
+      "displayName": "SQL 2017 Standard on Windows Server 2022 - Secured"
     },
     {
       "serviceId": "7369-3E4F-BB69",
-      "displayName": "Veritas NetBackup CloudPoint\u2122"
+      "displayName": "Veritas NetBackup CloudPoint™"
     },
     {
       "serviceId": "7376-C320-449C",
@@ -3359,7 +3371,7 @@
     },
     {
       "serviceId": "7669-04F9-6CC0",
-      "displayName": "OpenVINO\u2122 Toolkit Smart City Reference Implementation VM"
+      "displayName": "OpenVINO™ Toolkit Smart City Reference Implementation VM"
     },
     {
       "serviceId": "7671-D9A0-05F4",
@@ -3479,7 +3491,7 @@
     },
     {
       "serviceId": "7A84-B9E9-F017",
-      "displayName": "DDoS RADAR\u2122"
+      "displayName": "DDoS RADAR™"
     },
     {
       "serviceId": "7A9E-1E5A-520F",
@@ -3587,7 +3599,7 @@
     },
     {
       "serviceId": "7E85-8305-7C0D",
-      "displayName": "SQL Server 2016 Enterprise on Windows Server 2016"
+      "displayName": "SQL Server 2022 Enterprise on Windows Server 2022 - Secured"
     },
     {
       "serviceId": "7E89-D767-1538",
@@ -3611,7 +3623,7 @@
     },
     {
       "serviceId": "7F7F-516A-15EE",
-      "displayName": "OrangeHRM on Ubuntu 14.04 LTS"
+      "displayName": "OrangeHRM HR Management on Ubuntu 24.04 LTS"
     },
     {
       "serviceId": "7FE9-2F5C-D83F",
@@ -3643,7 +3655,7 @@
     },
     {
       "serviceId": "8106-83D6-189B",
-      "displayName": "Weka on Windows 2012 R2"
+      "displayName": "Weka 3.8 Workbench on Windows Server 2019"
     },
     {
       "serviceId": "8109-BCC6-9A03",
@@ -3731,7 +3743,7 @@
     },
     {
       "serviceId": "8480-0C9C-1578",
-      "displayName": "Dace IT\u2120with Sense Traffic Pulse\u2122 Smart Stadium Reference VM"
+      "displayName": "Dace IT℠with Sense Traffic Pulse™ Smart Stadium Reference VM"
     },
     {
       "serviceId": "8497-4E62-4555",
@@ -3763,7 +3775,7 @@
     },
     {
       "serviceId": "85C4-386C-A9E9",
-      "displayName": "Docker: The Ultimate Solution for Centos 8 and GCP"
+      "displayName": "Docker CE Engine and CLI on AlmaLinux 9 - Secured"
     },
     {
       "serviceId": "85CD-894A-BEAA",
@@ -3860,10 +3872,6 @@
     {
       "serviceId": "8976-89D6-F991",
       "displayName": "Firebird SQL RDBMS Server on Windows Server 2016"
-    },
-    {
-      "serviceId": "89B9-6A5A-B358",
-      "displayName": "Data Catalog"
     },
     {
       "serviceId": "89BD-C877-326D",
@@ -4003,7 +4011,7 @@
     },
     {
       "serviceId": "8E72-6AEF-08D5",
-      "displayName": "GitLab CE Community Edition-Collaborate and Manage Code Efficie"
+      "displayName": "GitLab CE Omnibus on Ubuntu 24.04 LTS"
     },
     {
       "serviceId": "8EAC-F496-5637",
@@ -4047,7 +4055,7 @@
     },
     {
       "serviceId": "9090-18FB-504F",
-      "displayName": "Limesurvey on Windows 2012 R2"
+      "displayName": "LimeSurvey 6.17 on Windows Server 2019"
     },
     {
       "serviceId": "90A5-466E-41D7",
@@ -4143,7 +4151,7 @@
     },
     {
       "serviceId": "93C5-1831-A65E",
-      "displayName": "PostgreSQL with Ubuntu 20.04 LTS"
+      "displayName": "PostgreSQL Community Server on Ubuntu 24.04 LTS - Secured"
     },
     {
       "serviceId": "93E3-9FF0-2204",
@@ -4222,6 +4230,10 @@
       "displayName": "ISaaS Producer Google Cloud"
     },
     {
+      "serviceId": "95B7-C96A-566A",
+      "displayName": "Universal Ledger API"
+    },
+    {
       "serviceId": "95FD-DB15-FA5A",
       "displayName": "Denodo Standard 8.0 VDP on Linux"
     },
@@ -4255,7 +4267,7 @@
     },
     {
       "serviceId": "96FC-5DC0-DDB6",
-      "displayName": "Umbraco CMS on Windows 2012 R2"
+      "displayName": "Umbraco 17.3.4 on Windows Server 2019"
     },
     {
       "serviceId": "9706-C845-9EFE",
@@ -4283,7 +4295,7 @@
     },
     {
       "serviceId": "985F-6DB4-8857",
-      "displayName": "SQL Server 2017 Enterprise on Windows Server 2019"
+      "displayName": "SQL Server 2017 Enterprise on Windows Server 2022: No Core Cap"
     },
     {
       "serviceId": "9864-1438-35FA",
@@ -4459,7 +4471,7 @@
     },
     {
       "serviceId": "9ECC-298A-7447",
-      "displayName": "Redis\u00ae Server on CentOS Stream 9"
+      "displayName": "Redis® Server on CentOS Stream 9"
     },
     {
       "serviceId": "9EEC-FF98-40B8",
@@ -4511,7 +4523,7 @@
     },
     {
       "serviceId": "A06E-F76E-668F",
-      "displayName": "Drupal With Ubuntu Server 20.04 LTS"
+      "displayName": "Drupal 11 on Ubuntu 24.04 LTS - Hardened"
     },
     {
       "serviceId": "A0F5-2E03-A25B",
@@ -4615,7 +4627,7 @@
     },
     {
       "serviceId": "A4AE-00F7-CCF9",
-      "displayName": "Tiki Wiki CMS on Windows 2012 R2"
+      "displayName": "Tiki Wiki CMS Groupware on Windows Server 2019"
     },
     {
       "serviceId": "A4E8-8129-69F3",
@@ -4635,7 +4647,7 @@
     },
     {
       "serviceId": "A549-DE71-08B7",
-      "displayName": "Maps Grounding Lite"
+      "displayName": "Maps Experience agent tools"
     },
     {
       "serviceId": "A59B-BFC3-46AD",
@@ -4659,7 +4671,7 @@
     },
     {
       "serviceId": "A5D8-B494-7EC3",
-      "displayName": "Introducing Squirrel Server: A Powerful Solution for Your Data "
+      "displayName": "squirrel server on Windows Server 2019"
     },
     {
       "serviceId": "A603-C604-CF0E",
@@ -4679,7 +4691,7 @@
     },
     {
       "serviceId": "A642-A42B-4E2B",
-      "displayName": "SQL Server 2017 Web on Windows Server 2016"
+      "displayName": "SQL Server 2017 Web on Windows Server 2019 - Secured"
     },
     {
       "serviceId": "A655-1EE9-24FC",
@@ -4775,7 +4787,7 @@
     },
     {
       "serviceId": "AA1E-78BC-757F",
-      "displayName": "Dace IT\u2120with Intel OpenVINO\u2122 Intelligent Traffic Management 2021"
+      "displayName": "Dace IT℠with Intel OpenVINO™ Intelligent Traffic Management 2021"
     },
     {
       "serviceId": "AA51-DD00-0D8F",
@@ -4951,7 +4963,7 @@
     },
     {
       "serviceId": "B07C-5C9A-88F9",
-      "displayName": "Secure Your Cloud with Golden Hardened Image"
+      "displayName": "Golden Hardened Image on Red Hat Enterprise Linux 9 - Secured"
     },
     {
       "serviceId": "B105-3FA4-37F2",
@@ -4963,7 +4975,7 @@
     },
     {
       "serviceId": "B114-A969-6354",
-      "displayName": "F5 BIG-IP VE \u2013 LTM/DNS   (BYOL, 2 Boot Locations)"
+      "displayName": "F5 BIG-IP VE – LTM/DNS   (BYOL, 2 Boot Locations)"
     },
     {
       "serviceId": "B122-05DF-82C7",
@@ -4983,11 +4995,11 @@
     },
     {
       "serviceId": "B1AA-3329-1C38",
-      "displayName": "Omni Device Lab Device Run"
+      "displayName": "Developer Device Platform Device Run"
     },
     {
       "serviceId": "B1C2-6403-243D",
-      "displayName": "Limesurvey on Ubuntu 14.04 LTS"
+      "displayName": "LimeSurvey 6.17 on Ubuntu 24.04 LTS - Pre-configured"
     },
     {
       "serviceId": "B1F7-67A6-84C8",
@@ -5115,7 +5127,7 @@
     },
     {
       "serviceId": "B6D8-1890-2539",
-      "displayName": "Nginx: High-Performance Web Server for Ubuntu 16.04 lts on GCP"
+      "displayName": "NGINX Web Server on Ubuntu 24.04 LTS - Optimized"
     },
     {
       "serviceId": "B6F1-C024-8E84",
@@ -5235,11 +5247,15 @@
     },
     {
       "serviceId": "BAFF-09F1-395B",
-      "displayName": "OrchardCMS: The Ultimate Content Management System"
+      "displayName": "Orchard collaboration Cloud Image on Windows Server 2012 R2"
     },
     {
       "serviceId": "BB3D-1760-4085",
-      "displayName": "Visual Studio Pro 2015 on Windows Server 2012 R2"
+      "displayName": "VS 2022 Professional on Windows Server 2025"
+    },
+    {
+      "serviceId": "BB51-353E-EAB2",
+      "displayName": "Gemini Data Analytics"
     },
     {
       "serviceId": "BB76-C283-3C55",
@@ -5247,7 +5263,7 @@
     },
     {
       "serviceId": "BBDB-A1ED-7E4F",
-      "displayName": "Redis\u00ae*-v-5-0-7-04-08-2021"
+      "displayName": "Redis®*-v-5-0-7-04-08-2021"
     },
     {
       "serviceId": "BBF3-4E26-7935",
@@ -5339,7 +5355,7 @@
     },
     {
       "serviceId": "C001-C139-6771",
-      "displayName": "Jenkins on Windows 2012 R2"
+      "displayName": "Jenkins LTS on Windows Server 2019"
     },
     {
       "serviceId": "C00D-1013-02B1",
@@ -5351,7 +5367,7 @@
     },
     {
       "serviceId": "C05C-C73D-6EC2",
-      "displayName": "Lamp With Ubuntu Server 20.04 LTS"
+      "displayName": "LAMP Apache MariaDB PHP on Ubuntu 24.04 LTS - Hardened"
     },
     {
       "serviceId": "C060-073E-5D94",
@@ -5407,7 +5423,7 @@
     },
     {
       "serviceId": "C1C3-C0B0-11F1",
-      "displayName": "GIMP on Windows 2012 R2"
+      "displayName": "GIMP Image Editor on Windows Server 2019"
     },
     {
       "serviceId": "C1DF-C4AD-C3EA",
@@ -5447,7 +5463,7 @@
     },
     {
       "serviceId": "C2C2-363D-1F89",
-      "displayName": "OrchardCMS: The Ultimate Content Management System"
+      "displayName": "Orchard Core CMS on Windows Server 2012 R2"
     },
     {
       "serviceId": "C313-A88F-D8AA",
@@ -5723,7 +5739,7 @@
     },
     {
       "serviceId": "CCA6-D23D-4CD6",
-      "displayName": "Efficient Load Balancing Solutions for Ubuntu 20.04 lts focal"
+      "displayName": "HAProxy Load Balancer on Ubuntu 24.04 LTS"
     },
     {
       "serviceId": "CCD8-9BF1-090E",
@@ -5743,11 +5759,11 @@
     },
     {
       "serviceId": "CDD8-6FD5-E320",
-      "displayName": "PlasmaENGINE\u00ae"
+      "displayName": "PlasmaENGINE®"
     },
     {
       "serviceId": "CE1D-E1A6-DFAC",
-      "displayName": "Windows File Server on Windows server 2012r2 and GCP"
+      "displayName": "Windows File Server on Windows Server 2025"
     },
     {
       "serviceId": "CE28-B9D9-FA03",
@@ -5767,7 +5783,7 @@
     },
     {
       "serviceId": "CEE1-AB33-61D7",
-      "displayName": "Acquia Drupal on Red Hat Enterprise Linux 7"
+      "displayName": "Drupal 11 on Red Hat Enterprise Linux 9 - Secured"
     },
     {
       "serviceId": "CF19-8E92-8CCB",
@@ -5799,7 +5815,7 @@
     },
     {
       "serviceId": "D15A-FCFE-A87E",
-      "displayName": "F5 BIG-IP VE \u2013 ALL   (BYOL, 1 Boot Location)"
+      "displayName": "F5 BIG-IP VE – ALL   (BYOL, 1 Boot Location)"
     },
     {
       "serviceId": "D163-14AA-9CC8",
@@ -5887,7 +5903,7 @@
     },
     {
       "serviceId": "D43B-BD29-C4B8",
-      "displayName": "MySQL 5.6 on Red Hat Enterprise Linux 7"
+      "displayName": "MySQL Community Server on Red Hat Enterprise Linux 9 - Secured"
     },
     {
       "serviceId": "D455-D696-6F00",
@@ -5899,7 +5915,7 @@
     },
     {
       "serviceId": "D47F-5264-0EC4",
-      "displayName": "SQL Server 2014 Enterprise on Windows Server 2012 R2"
+      "displayName": "SQL Server 2022 Standard on Windows Server 2022 - Secured"
     },
     {
       "serviceId": "D4BA-2EE5-1D7D",
@@ -5935,7 +5951,7 @@
     },
     {
       "serviceId": "D5D5-3B5E-42C7",
-      "displayName": "Efficient Web Development with LAMP Stack on Centos 7 and GCP"
+      "displayName": "LAMP Apache MariaDB PHP on AlmaLinux 9"
     },
     {
       "serviceId": "D60B-B3DA-95A9",
@@ -5963,7 +5979,7 @@
     },
     {
       "serviceId": "D6CE-C5C5-6E28",
-      "displayName": "IIS Web Server for Windows server 2012r2 and GCP"
+      "displayName": "IIS Web Server on Windows Server 2025"
     },
     {
       "serviceId": "D6DC-BAE5-27A7",
@@ -6028,10 +6044,6 @@
     {
       "serviceId": "D884-E686-6DCB",
       "displayName": "WordPress for Intel packaged by Bitnami\r\n"
-    },
-    {
-      "serviceId": "D8BB-83D8-6D26",
-      "displayName": "Wiz"
     },
     {
       "serviceId": "D8E6-8312-FE6B",
@@ -6111,7 +6123,7 @@
     },
     {
       "serviceId": "DB23-EB68-0CA9",
-      "displayName": "Bitnami LMS powered by Moodle\u2122 LMS"
+      "displayName": "Bitnami LMS powered by Moodle™ LMS"
     },
     {
       "serviceId": "DB2B-AE22-9081",
@@ -6183,11 +6195,11 @@
     },
     {
       "serviceId": "DD3A-CCB2-2B76",
-      "displayName": "Apache Kafka\u00ae on Confluent Cloud\u2122"
+      "displayName": "Apache Kafka® on Confluent Cloud™"
     },
     {
       "serviceId": "DD97-1746-B345",
-      "displayName": "EC Cube Global on Windows 2012 R2"
+      "displayName": "EC-CUBE Global Cloud Image on Windows Server 2019"
     },
     {
       "serviceId": "DDB4-B88A-C380",
@@ -6287,7 +6299,7 @@
     },
     {
       "serviceId": "E09D-26AD-C9A8",
-      "displayName": "Virtru for Data Encryption, Protection, and Privacy"
+      "displayName": "Virtru Email Gateway"
     },
     {
       "serviceId": "E0A6-9DE6-C505",
@@ -6307,7 +6319,7 @@
     },
     {
       "serviceId": "E158-26A8-50D0",
-      "displayName": "MODx CMS on Windows 2012 R2"
+      "displayName": "MODX Revolution 3.2 on Windows Server 2019"
     },
     {
       "serviceId": "E162-DA67-405A",
@@ -6479,7 +6491,7 @@
     },
     {
       "serviceId": "E8C6-3110-5AA7",
-      "displayName": "Internet Information Server with Windows 2016"
+      "displayName": "Internet Information Server on Windows server 2019"
     },
     {
       "serviceId": "E8CF-817F-28B5",
@@ -6487,7 +6499,7 @@
     },
     {
       "serviceId": "E8D5-FB34-2DB9",
-      "displayName": "Bitnami VM for Redis\u00ae"
+      "displayName": "Bitnami VM for Redis®"
     },
     {
       "serviceId": "E904-3803-243D",
@@ -6495,7 +6507,7 @@
     },
     {
       "serviceId": "E958-B024-457B",
-      "displayName": "GitLab CE Community Edition-Collaborate and Manage Code Efficie"
+      "displayName": "GitLab CE Community Edition on Gcp cloud"
     },
     {
       "serviceId": "E9B0-8F93-73F6",
@@ -6559,7 +6571,7 @@
     },
     {
       "serviceId": "EC22-1A6C-8E2D",
-      "displayName": "Joomla: The Ultimate CMS for Ubuntu 20.04 lts focal and GCP"
+      "displayName": "Joomla on Ubuntu 24.04 LTS"
     },
     {
       "serviceId": "ECA1-E604-FA86",
@@ -6639,7 +6651,7 @@
     },
     {
       "serviceId": "EE83-8F28-2310",
-      "displayName": "Sql Server 2014 Web on Windows Server 2019 "
+      "displayName": "SQL Server 2022 Web on Windows Server 2022 - Hardened"
     },
     {
       "serviceId": "EEEF-E90C-5339",
@@ -6727,7 +6739,7 @@
     },
     {
       "serviceId": "F235-B01A-F83C",
-      "displayName": "Apache Tomcat-The Ultimate Web Server for Windows server 2012r2"
+      "displayName": "Apache Solr on Windows Server 2025"
     },
     {
       "serviceId": "F23D-CCEF-18F8",
@@ -6803,7 +6815,7 @@
     },
     {
       "serviceId": "F56F-579A-F8CC",
-      "displayName": "MySQL 8.0 With RedHat 8"
+      "displayName": "MySQL Community Server on Red Hat Enterprise Linux 8 - Hardened"
     },
     {
       "serviceId": "F573-2502-2C23",
@@ -6819,11 +6831,11 @@
     },
     {
       "serviceId": "F5ED-1150-4E7B",
-      "displayName": "MySQL 5.6 on Ubuntu 16.04 LTS"
+      "displayName": "MySQL 8.0 on Ubuntu 24.04 LTS - Secured"
     },
     {
       "serviceId": "F693-D53B-4ACE",
-      "displayName": "Navigation API"
+      "displayName": "Navigation"
     },
     {
       "serviceId": "F69D-0427-A05C",
@@ -6851,7 +6863,7 @@
     },
     {
       "serviceId": "F732-B69E-DE8C",
-      "displayName": "Introduction to LAMP Stack"
+      "displayName": "LAMP Apache MariaDB PHP on Red Hat Enterprise Linux 9 - Secured"
     },
     {
       "serviceId": "F739-AC70-5498",
@@ -6907,7 +6919,7 @@
     },
     {
       "serviceId": "F908-4554-2C79",
-      "displayName": "Modernization Platform as a Service (ModPaaS\u2122)"
+      "displayName": "Modernization Platform as a Service (ModPaaS™)"
     },
     {
       "serviceId": "F910-D9D2-9BED",
@@ -6951,7 +6963,7 @@
     },
     {
       "serviceId": "FA5F-3336-B946",
-      "displayName": "Discover Freemind on Windows server 2012r2"
+      "displayName": "Freeplane 1.12.12 on Windows Server 2025"
     },
     {
       "serviceId": "FAA8-0DAE-56FA",

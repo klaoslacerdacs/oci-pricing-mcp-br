@@ -50,7 +50,8 @@ async function fetchAws(): Promise<Row[]> {
   for (const { code, name } of AWS_CONFIG) {
     for (const region of AWS_REGIONS) {
       const res = await fetch(`${AWS_BASE}/${code}/current/${region}/index.json`, { signal: AbortSignal.timeout(60000) });
-      if (!res.ok) { console.error(`  aws ${name} @ ${region}: HTTP ${res.status} (skip)`); continue; }
+      // Partial data would silently drop a service: fail so the committed bundle stays.
+      if (!res.ok) throw new Error(`aws ${name} @ ${region}: HTTP ${res.status}`);
       const offer = (await res.json()) as AwsOffer;
       let kept = 0;
       for (const [sku, terms] of Object.entries(offer.terms.OnDemand || {})) {

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parseOnDemandHourly, parseSpec, chooseOciBurstBaseline } from './vantage.js';
+import { parseOnDemandHourly, parseSpec, chooseOciBurstBaseline, azureVantageType, azureVantageRegion } from './vantage.js';
 
 // Canned Vantage markdown (real shape: leading pipe, padded OS cells).
 const REGION_MD = `
@@ -42,5 +42,14 @@ describe('chooseOciBurstBaseline (T-family de-para)', () => {
   });
   it('non-T instance returns null (no burst de-para)', () => {
     expect(chooseOciBurstBaseline('m5.large', 2, 1)).toBeNull();
+  });
+});
+
+describe('azure → vantage slugs', () => {
+  it('normalizes ARM names', () => {
+    expect(azureVantageType('Standard_D2s_v5')).toBe('d2sv5');
+    expect(azureVantageType('d2sv5')).toBe('d2sv5');
+    expect(azureVantageRegion('eastus')).toBe('us-east');
+    expect(azureVantageRegion('brazil-south')).toBe('brazil-south');
   });
 });
